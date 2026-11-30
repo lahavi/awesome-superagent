@@ -114,6 +114,7 @@ A Source is where SuperAgent hears about work. The official bundle ships GitHub 
 - [gh-gitlab](https://github.com/hoogte-oile/gh-gitlab) - A `gh`-compatible CLI that translates the GitHub Source's API calls to GitLab, so an unmodified SuperAgent can watch a GitLab project, documented in Chinese.
 - [dsh-super-chat](https://github.com/gekailin/dsh-super-chat) - A chat panel and Source that turns tagged messages into Tickets, with SQLite storage and an optional WeChat bridge.
 - [dsh-superagent-linear](https://github.com/lkshrk/dsh-superagent-linear) - A Linear Source that turns agent-session delegations and mentions into Triggers, can work through sub-issues in dependency order, and completes the Issue when its pull request merges.
+- [dsh-superagent-signal](https://github.com/lkshrk/dsh-superagent-signal) - A Signal Source that turns allowed group messages into Triggers and posts replies and ticket notices back to the group, for the author's dsh-superagent fork and a self-hosted Signal hub.
 
 ### Panels and UI
 
@@ -123,6 +124,7 @@ A Source is where SuperAgent hears about work. The official bundle ships GitHub 
 - [dsh-superagent-ui](https://github.com/hustnn/dsh-superagent-ui) - A local operator console with a ticket board, calibration of the agent's judgments, policy and prompt editors, and health views, with a demo-data preview.
 - [dsh-superagent-view](https://github.com/ft54482/dsh-superagent-view) - A read-only status page in the Harness Web UI that shows health, executor load, tickets that need a person, and recent eval decisions through an allowlisted proxy to the management API.
 - [dsh-superagent-session-fold](https://github.com/yichao-agent/dsh-superagent-session-fold) - A Harness client plugin that folds Worker sessions into one status row in the sidebar and hides their directories from the New Session workspace picker.
+- [Super Jipaige Board](https://github.com/sycflash/dsh-jipaige-board) - A read-only Harness plugin that shows Tickets as stations on an assembly line, with their stage, durations, sub-agent links, and recent tool calls, documented in Chinese.
 
 ### Ports
 
@@ -159,7 +161,7 @@ Independently maintained forks of the prototype with substantial changes of thei
 - [xys-superagent-prototype](https://github.com/ProfYangShengXu/xys-superagent-prototype) - A Python ticket ledger for agent work in one process and one SQLite file.
 - [dsh-super-agent](https://github.com/vicfei/dsh-super-agent) - An executor-agnostic TypeScript take on admission tables, observe mode, and tickets for any CLI coding agent.
 - [dsh-superagent-java](https://github.com/yuzhiyang1/dsh-superagent-java) - A Java 21 rewrite aimed at parity with the prototype, with a web console and an acceptance matrix, documented in Chinese.
-- [dsh-super-agent (LofiSu)](https://github.com/LofiSu/dsh-super-agent) - A TypeScript runtime with its own harness that maps each feature of the design article to code and tests, for any OpenAI-compatible model.
+- [LofiBot](https://github.com/LofiSu/LofiBot) - A local TypeScript runtime with its own harness that maps the design article's domain model to code and tests, for any OpenAI-compatible model.
 - [OpenSuperAgent](https://github.com/thefullgc/opensuperagent) - A self-hosted implementation of the design article on npm, with a web console, Router and Worker model routing, and built-in Worker roles and skills, documented in Chinese and English.
 
 ## Related Projects
