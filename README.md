@@ -94,6 +94,7 @@ SuperAgent runs as a profile of DeepSeek Harness (`dsh`), DeepSeek's open-source
 - [I Ran dsh-superagent End to End](https://dev.to/geekcoding101/i-ran-deepseeks-dsh-superagent-end-to-end-a-hands-on-deep-dive-a29) - A hands-on run on macOS with setup gotchas, three ticket scenarios, and a code-level look at the two-layer authorization.
 - [dsh-superagent-anatomy](https://github.com/HY-love-sleep/dsh-superagent-anatomy) - A source-level trace of how a Feishu message becomes a Worker task, with commit-pinned code links, a glossary, and an interactive flow animation, in Chinese.
 - [We Tested Super-agent: Who Supervises the AI Manager?](https://www.163.com/dy/article/LBFSSPCV0511DPVD.html) - AI Tech Review runs the prototype on a seeded repository with concurrency, mid-task changes, planted injections, and a cost comparison against a single session, in Chinese.
+- [About DeepSeek's SuperAgent, and Our Practice](https://aliyun.github.io/ai-agent-handbook/cases/personal-agent/deepseek-superagent.html) - A chapter of Alibaba Cloud's AI Agent Handbook that reads the prototype's code (the model proposes and the program decides, an outbox for side effects, observe-first rules) and compares it with the authors' own channel-based agent workspace, in Chinese.
 
 ## Security
 
@@ -143,6 +144,8 @@ Independently maintained forks of the prototype with substantial changes of thei
 - [multi-superagent](https://github.com/pprp/multi-superagent) - Runs several isolated repositories in one Harness profile, each with its own Sources, Policy, state, and panel view, documented in Chinese.
 - [dsh-superagent-local](https://github.com/mengzhongjie/dsh-superagent-local) - Takes requests from a main session in each Harness workspace instead of GitHub, with attachments passed to Workers.
 - [dsh-superagent-hardened](https://github.com/minrahim1999/dsh-superagent-hardened) - Runs Worker sessions under a configurable `workspace-write` preset instead of `danger-full-access`, blocks host-dangerous commands by default, and leaves the host's Git configuration alone, with every change documented.
+- [dsh-superagent-atomgitcli](https://github.com/EcoSight/dsh-superagent-atomgitcli) - Adapts the prototype to GitCode, with a GitCode Source, automatic fixes for failing default-branch pipelines, and a gitleaks scan before every Worker push, documented in Chinese.
+- [dsh-superagent-crew](https://github.com/1764364648/dsh-superagent-crew) - Extends the prototype into a delivery team of 21 roles, where a project-manager model picks the roles for each job and runs a task graph with review, QA, and approval gates, plus DingTalk, Telegram, and QQ Sources, documented in Chinese.
 
 ### Developer Tools
 
