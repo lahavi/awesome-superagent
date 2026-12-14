@@ -134,6 +134,7 @@ A Source is where SuperAgent hears about work. The official bundle ships GitHub 
 - [pi-superagent](https://github.com/aicodewith-team/pi-superagent) - A port to the pi coding agent that works with any model pi supports.
 - [claude-superagent](https://github.com/lyra-planet/claude-superagent) - A port to Claude Code through the Claude Agent SDK that keeps the upstream domain core, with a terminal Source and hook-enforced Worker rules.
 - [pi-superagent (nocoo)](https://github.com/nocoo/pi-superagent) - A standalone port that keeps the domain core and authorization rules, runs the Router and Workers as persistent Pi SDK sessions, and adds Inbox and local IM Sources and a CLI, with no DSH dependency.
+- [dsh-windows-superagent](https://github.com/HiSeax/dsh-windows-superagent) - A native Windows port with no WSL, plus a ticket board panel, a personal WeChat Source, a local-repository fallback when GitHub isn't configured, and observe-first accept modes, documented in Chinese and English.
 
 ### Forks
 
@@ -170,7 +171,6 @@ Independently maintained forks of the prototype with substantial changes of thei
 ## Related Projects
 
 - [dsh-session-superagent](https://github.com/MYCF711/dsh-session-superagent) - A session-level take that watches a repository and wakes one Harness session, without a separate instance.
-- [Patchwork](https://github.com/ADWMC/Patchwork) - A coding agent for Harness with verifiable tasks, retrieval, memory, and native SuperAgent support.
 - [cc-codex-super-agent](https://github.com/Kevin-Pal/cc-codex-super-agent) - A Router and Worker workflow with Claude Code as the Router and native Codex sessions as Workers.
 - [cloud-superagent](https://github.com/konbakuyomu/cloud-superagent) - An adaptation of the dispatch design to Claude Code cloud sessions, with deterministic queue, ticket, and gate CLIs, documented in Chinese.
 - [omp-superagent](https://github.com/dbc-hbin/omp-superagent) - A Discord, Telegram, and Slack gateway for oh-my-pi where one head session works directly or delegates to independent lane sessions, modeled in part on the prototype.
