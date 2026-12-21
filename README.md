@@ -93,7 +93,7 @@ SuperAgent runs as a profile of DeepSeek Harness (`dsh`), DeepSeek's open-source
 - [super-agent-open-questions](https://github.com/FranciscoLaurent/super-agent-open-questions) - Proposed answers to the design article's four open questions, with small simulation experiments, in Chinese.
 - [I Ran dsh-superagent End to End](https://dev.to/geekcoding101/i-ran-deepseeks-dsh-superagent-end-to-end-a-hands-on-deep-dive-a29) - A hands-on run on macOS with setup gotchas, three ticket scenarios, and a code-level look at the two-layer authorization.
 - [dsh-superagent-anatomy](https://github.com/HY-love-sleep/dsh-superagent-anatomy) - A source-level trace of how a Feishu message becomes a Worker task, with commit-pinned code links, a glossary, and an interactive flow animation, in Chinese.
-- [We Tested Super-agent: Who Supervises the AI Manager?](https://www.163.com/dy/article/LBFSSPCV0511DPVD.html) - AI Tech Review runs the prototype on a seeded repository with concurrency, mid-task changes, planted injections, and a cost comparison against a single session, in Chinese.
+- [We Tested Super-agent: Who Supervises the AI Manager?](https://www.leiphone.com/category/yanxishe/Ol8ct7RJTmFKt2bc.html) - AI Tech Review runs the prototype on a seeded repository with concurrency, mid-task changes, planted injections, and a cost comparison against a single session, in Chinese.
 - [About DeepSeek's SuperAgent, and Our Practice](https://aliyun.github.io/ai-agent-handbook/cases/personal-agent/deepseek-superagent.html) - A chapter of Alibaba Cloud's AI Agent Handbook that reads the prototype's code (the model proposes and the program decides, an outbox for side effects, observe-first rules) and compares it with the authors' own channel-based agent workspace, in Chinese.
 
 ## Security
@@ -116,6 +116,7 @@ A Source is where SuperAgent hears about work. The official bundle ships GitHub 
 - [dsh-super-chat](https://github.com/gekailin/dsh-super-chat) - A chat panel and Source that turns tagged messages into Tickets, with SQLite storage and an optional WeChat bridge.
 - [dsh-superagent-linear](https://github.com/lkshrk/dsh-superagent-linear) - A Linear Source that turns agent-session delegations and mentions into Triggers, can work through sub-issues in dependency order, and completes the Issue when its pull request merges.
 - [dsh-superagent-signal](https://github.com/lkshrk/dsh-superagent-signal) - A Signal Source that turns allowed group messages into Triggers and posts replies and ticket notices back to the group, for the author's dsh-superagent fork and a self-hosted Signal hub.
+- [superagent-source (Biz AI)](https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/superagent-source) - A Source that turns events from business systems speaking the Bridge v1 protocol into Triggers and writes the agent's replies back as proposals a person reviews, part of the Biz AI plugin framework, documented in English and Chinese.
 
 ### Panels and UI
 
