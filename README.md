@@ -103,6 +103,7 @@ SuperAgent runs as a profile of DeepSeek Harness (`dsh`), DeepSeek's open-source
 - [Proactive Coding Agent Security](https://agentbeam.com/blog/deepseek-super-agent-proactive-coding-agent-triggers-security) - How Triggers and Mandates work, and where prompt injection fits.
 - [Coding agent that watches team chats](https://www.helpnetsecurity.com/2026/11/02/deepseek-dsh-superagent/) - Help Net Security's coverage of the release and its risks.
 - [How to Set Up DeepSeek Super-Agent Safely](https://avinashsangle.com/blog/deepseek-super-agent-setup-guide) - A safety-first setup guide that explains how anyone commenting on a subscribed thread can reach or resume a Ticket, with isolation, allowlist, and auto-merge advice.
+- [An Earnest AI Is Easier to Fool](https://cyberq.tw/2026/11/07/deepseek-dsh-superagent-prototype-test/) - CyberQ runs the prototype in an isolated container, confirms that the authorization gate holds, and shows a planted source comment making a Worker paste a dummy secret into a pull request, with hardening advice, in Chinese.
 
 ## Tools and Extensions
 
@@ -127,6 +128,7 @@ A Source is where SuperAgent hears about work. The official bundle ships GitHub 
 - [dsh-superagent-view](https://github.com/ft54482/dsh-superagent-view) - A read-only status page in the Harness Web UI that shows health, executor load, tickets that need a person, and recent eval decisions through an allowlisted proxy to the management API.
 - [dsh-superagent-session-fold](https://github.com/yichao-agent/dsh-superagent-session-fold) - A Harness client plugin that folds Worker sessions into one status row in the sidebar and hides their directories from the New Session workspace picker.
 - [Super Jipaige Board](https://github.com/sycflash/dsh-jipaige-board) - A read-only Harness plugin that shows Tickets as stations on an assembly line, with their stage, durations, sub-agent links, and recent tool calls, documented in Chinese.
+- [dsh-superagent-power](https://github.com/MingoYung/dsh-superagent-power) - A Windows Harness plugin that adds one global switch to the composer for starting SuperAgent and shutting it down gracefully, with a confirmation when tasks are running, documented in Chinese.
 
 ### Ports
 
@@ -159,6 +161,7 @@ Independently maintained forks of the prototype with substantial changes of thei
 
 - [dsh-game-studio](https://github.com/yinhaox/dsh-game-studio) - A Godot 4 game studio kit with extra Sources, Guards, Worker playbooks, and a project template, documented in Chinese.
 - [dsh-plan-superagent](https://github.com/steveopen1/dsh-plan-superagent) - A plan board that turns one sentence into a task tree with a human approval gate, dispatches each ready task as a SuperAgent ticket, and writes the pull request and CI evidence back, documented in Chinese.
+- [Super-Org](https://github.com/neug-ai/super-org) - A project workspace built on the prototype that turns meeting notes into tasks with owners, dependencies, and human acceptance, linked to DingTalk and GitHub, and runs its agent work through Codex.
 
 ## Reimplementations
 
